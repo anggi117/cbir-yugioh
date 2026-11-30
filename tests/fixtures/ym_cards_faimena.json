@@ -1,0 +1,218 @@
+[
+ {
+  "_id": "67a6f9bc99e3de283a568402",
+  "konamiID": "1498449",
+  "gameId": "21355",
+  "name": "Dracotail Faimena",
+  "type": "Monster",
+  "alternateArt": false,
+  "monsterType": [
+   "Effect"
+  ],
+  "level": 5,
+  "race": "Spellcaster",
+  "attribute": "WATER",
+  "atk": 1300,
+  "def": 2500,
+  "description": "During the Main Phase (Quick Effect): You can discard this card; Fusion Summon 1 Dragon or Spellcaster monster from your Extra Deck, using monsters from your hand or field. If this card is sent to the GY as material for a Fusion Summon: You can Set 1 \"Dracotail\" Spell/Trap from your Deck. You can only use each effect of \"Dracotail Faimena\" once per turn.",
+  "handtrap": true,
+  "floodgate": false,
+  "linkArrows": [],
+  "obtain": [
+   {
+    "source": {
+     "_id": "67dd553a4b406cc6560c779c",
+     "name": "Deck-Build Pack: Justice Hunters"
+    },
+    "rarity": "Super Rare",
+    "_id": "67dd56664b406cc6560c838c"
+   },
+   {
+    "source": {
+     "_id": "685350f1b78b45fb9e604cf8",
+     "name": "Justice Hunters"
+    },
+    "rarity": "Ultra Rare",
+    "_id": "687e63b7227f9dda7a1ec085"
+   },
+   {
+    "source": {
+     "_id": "685350f1b78b45fb9e604cf8",
+     "name": "Justice Hunters"
+    },
+    "rarity": "Starlight Rare",
+    "_id": "687e661c9f6ef18f3470a323"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Ultra Rare",
+    "_id": "69d9157c9bbba7166f5e1f6e"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Super Rare",
+    "_id": "69d9158ac1e7c68b7672e8a3"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Secret Rare",
+    "_id": "69d9160d3a44b1d348df5163"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Platinum Secret Rare",
+    "_id": "69d91673a6f0b3a6c630ff77"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Collector's Rare",
+    "_id": "69d916c99bbba7166f5e32bf"
+   },
+   {
+    "source": {
+     "_id": "69b6aca0265de2c90ca750c2",
+     "name": "Rarity Collection 5"
+    },
+    "rarity": "Ultimate Rare",
+    "_id": "69d9171fb00495d6d3b97b7d"
+   },
+   {
+    "source": {
+     "_id": "6a2b24a508d16c262ed017a7",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Secret Rare",
+    "_id": "6a2b2559c9306121e2bfbeb5"
+   },
+   {
+    "source": {
+     "_id": "6a47adaf659220ad61892356",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Secret Rare",
+    "_id": "6a9571ca386f33ba362f505f"
+   },
+   {
+    "source": {
+     "_id": "6a47adaf659220ad61892356",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Ultra Rare",
+    "_id": "6a957203efdcbae5824729e2"
+   },
+   {
+    "source": {
+     "_id": "6a2b24a508d16c262ed017a7",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Ultra Rare",
+    "_id": "6a957213386f33ba362f560f"
+   }
+  ],
+  "release": null,
+  "mdRelease": "2025-12-05T06:20:00.000Z",
+  "popRank": 1.7976931348623157e+308,
+  "tcgPopRank": 461,
+  "ocgPopRank": 569,
+  "deckTypes": [],
+  "deckTypesOCG": [
+   "Dracotail",
+   "Branded",
+   "Shaddoll",
+   "Dragonmaid",
+   "Invoked Dracotail"
+  ],
+  "deckTypesTCG": [
+   "Chaos Ritual",
+   "Dracotail",
+   "Invoked Dracotail",
+   "Branded",
+   "Fairy Tail Dracotail",
+   "Predaplant Dracotail",
+   "Dragonmaid"
+  ],
+  "isUpdated": true,
+  "skills": [],
+  "ocgRelease": "2025-03-22T12:00:00.000Z",
+  "engine": true,
+  "tcgRelease": "2025-07-31T11:00:00.000Z",
+  "tcgPlayerUrl": "https://www.tcgplayer.com/product/713300/yugioh-limited-pack-world-championship-2026-dracotail-faimena",
+  "usdPrice": 0.17,
+  "genesysPoints": 30,
+  "description_ja": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分・相手のメインフェイズに、このカードを手札から捨てて発動できる。自分の手札・フィールドのモンスターを融合素材とし、ドラゴン族・魔法使い族の融合モンスター１体を融合召喚する。\n②：このカードが融合召喚の素材となって墓地へ送られた場合に発動できる。デッキから「ドラゴンテイル」魔法・罠カード１枚を自分フィールドにセットする。",
+  "name_ja": "星辰砲手ファイメナ"
+ },
+ {
+  "_id": "6a2b230e52b50e8e9b4a09a3",
+  "konamiID": "1498449",
+  "gameId": "21355",
+  "name": "Dracotail Faimena",
+  "type": "Monster",
+  "alternateArt": true,
+  "monsterType": [
+   "Effect"
+  ],
+  "level": 5,
+  "race": "Spellcaster",
+  "attribute": "WATER",
+  "atk": 1300,
+  "def": 2500,
+  "rarity": null,
+  "description": "During the Main Phase (Quick Effect): You can discard this card; Fusion Summon 1 Dragon or Spellcaster monster from your Extra Deck, using monsters from your hand or field. If this card is sent to the GY as material for a Fusion Summon: You can Set 1 \"Dracotail\" Spell/Trap from your Deck. You can only use each effect of \"Dracotail Faimena\" once per turn.",
+  "name_ja": "星辰砲手ファイメナ",
+  "description_ja": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分・相手のメインフェイズに、このカードを手札から捨てて発動できる。自分の手札・フィールドのモンスターを融合素材とし、ドラゴン族・魔法使い族の融合モンスター１体を融合召喚する。\n②：このカードが融合召喚の素材となって墓地へ送られた場合に発動できる。デッキから「ドラゴンテイル」魔法・罠カード１枚を自分フィールドにセットする。",
+  "handtrap": true,
+  "floodgate": false,
+  "linkArrows": [],
+  "obtain": [
+   {
+    "source": {
+     "_id": "6a2b24a508d16c262ed017a7",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Secret Rare",
+    "_id": "6a2b2559c9306121e2bfbeb5"
+   },
+   {
+    "source": {
+     "_id": "6a47adaf659220ad61892356",
+     "name": "Limited Pack World Championship 2026"
+    },
+    "rarity": "Secret Rare",
+    "_id": "6a9571ca386f33ba362f505f"
+   }
+  ],
+  "release": null,
+  "mdRelease": "2026-08-19T04:00:00.000Z",
+  "isUpdated": true,
+  "popRank": 133,
+  "tcgPopRank": 1.7976931348623157e+308,
+  "ocgPopRank": 1.7976931348623157e+308,
+  "deckTypes": [
+   "Branded",
+   "Dracotail"
+  ],
+  "ocgRelease": "2026-08-29T11:00:00.000Z",
+  "tcgPlayerUrl": "https://www.tcgplayer.com/product/713300/yugioh-limited-pack-world-championship-2026-dracotail-faimena",
+  "usdPrice": 0.17,
+  "deckTypesOCG": [],
+  "deckTypesTCG": [],
+  "tcgRelease": "2026-08-29T12:39:00.000Z",
+  "nameRelease": null
+ }
+]

@@ -1,0 +1,1036 @@
+[
+ {
+  "_id": "631ac6d9e0507c998e6f2a34",
+  "name": "Branded",
+  "card": "60c2b3a9a0e24f2d54a513dc",
+  "deckBreakdown": {
+   "total": 0,
+   "avgSize": 0,
+   "avgMainSize": 0,
+   "cards": []
+  },
+  "deckBreakdownOCG": {
+   "total": 9,
+   "avgSize": 56,
+   "avgMainSize": 41,
+   "cards": [
+    {
+     "card": "67a6f99899e3de283a567e6d",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156b88"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156b89"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156b8a"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 3
+    },
+    {
+     "card": "67a6f9bc99e3de283a568402",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156b8b"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156b8c"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156b8d"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 3
+    }
+   ],
+   "sideCards": [
+    {
+     "card": "6a32990fa831ee0799ae2786",
+     "trend": "down",
+     "at": 2,
+     "per": 33,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 33,
+       "_id": "6ac1749d468f05990c156a4d"
+      },
+      {
+       "at": 1,
+       "per": 22,
+       "_id": "6ac1749d468f05990c156a4e"
+      },
+      {
+       "at": 3,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a4f"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 66.66666666666667,
+     "avgAt": 1.83
+    },
+    {
+     "card": "661bce466ec87b0f4bd79a25",
+     "trend": "up",
+     "at": 3,
+     "per": 33,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 44,
+       "_id": "6ac1749d468f05990c156a50"
+      },
+      {
+       "at": 1,
+       "per": 22,
+       "_id": "6ac1749d468f05990c156a51"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a52"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 55.55555555555556,
+     "avgAt": 2.2
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52cd7",
+     "trend": "",
+     "at": 3,
+     "per": 33,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 56,
+       "_id": "6ac1749d468f05990c156a53"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a54"
+      },
+      {
+       "at": 2,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a55"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 44.44444444444444,
+     "avgAt": 2.75
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a5259a",
+     "trend": "up",
+     "at": 1,
+     "per": 44,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 56,
+       "_id": "6ac1749d468f05990c156a56"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a57"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a58"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 44.44444444444444,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3a9a0e24f2d54a515a2",
+     "trend": "down",
+     "at": 2,
+     "per": 33,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 67,
+       "_id": "6ac1749d468f05990c156a59"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a5a"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a5b"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 33.33333333333334,
+     "avgAt": 2
+    },
+    {
+     "card": "6a75f6731535ee055b62b4e2",
+     "trend": "down",
+     "at": 1,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 67,
+       "_id": "6ac1749d468f05990c156a5c"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a5d"
+      },
+      {
+       "at": 3,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a5e"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 33.33333333333334,
+     "avgAt": 1.67
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52e1e",
+     "trend": "up",
+     "at": 2,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 67,
+       "_id": "6ac1749d468f05990c156a5f"
+      },
+      {
+       "at": 1,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a60"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a61"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 33.33333333333334,
+     "avgAt": 1.67
+    },
+    {
+     "card": "60c2b3aca0e24f2d54a53307",
+     "trend": "up",
+     "at": 1,
+     "per": 33,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 67,
+       "_id": "6ac1749d468f05990c156a62"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a63"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a64"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 33.33333333333334,
+     "avgAt": 1
+    },
+    {
+     "card": "6a5997009575f8376275011d",
+     "trend": "down",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a65"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a66"
+      },
+      {
+       "at": 2,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a67"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2.5
+    },
+    {
+     "card": "60c2b3a9a0e24f2d54a514ff",
+     "trend": "",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a68"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a69"
+      },
+      {
+       "at": 2,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a6a"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2.5
+    },
+    {
+     "card": "60c2b3a9a0e24f2d54a517b6",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a6b"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a6c"
+      },
+      {
+       "at": 2,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a6d"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2.5
+    },
+    {
+     "card": "60c2b3a9a0e24f2d54a515b1",
+     "trend": "",
+     "at": 2,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a6e"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a6f"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a70"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2
+    },
+    {
+     "card": "668e7b81f41bde5827d1a22d",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a71"
+      },
+      {
+       "at": 1,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a72"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a73"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2
+    },
+    {
+     "card": "69e6ed6796b4051dd5cb9479",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a74"
+      },
+      {
+       "at": 1,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a75"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a76"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aaa0e24f2d54a52011",
+     "trend": "up",
+     "at": 3,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a77"
+      },
+      {
+       "at": 1,
+       "per": 11,
+       "_id": "6ac1749d468f05990c156a78"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a79"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3a9a0e24f2d54a514e5",
+     "trend": "",
+     "at": 1,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a7a"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a7b"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a7c"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aaa0e24f2d54a5237e",
+     "trend": "down",
+     "at": 1,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a7d"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a7e"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a7f"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aaa0e24f2d54a51d8c",
+     "trend": "",
+     "at": 1,
+     "per": 22,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 78,
+       "_id": "6ac1749d468f05990c156a80"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a81"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a82"
+      }
+     ],
+     "aboveThresh": true,
+     "totalPer": 22.222222222222214,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aca0e24f2d54a53869",
+     "trend": "down",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a83"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a84"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a85"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "68dd41a53c6db17f93d6e62a",
+     "trend": "down",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a86"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a87"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a88"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aca0e24f2d54a53b52",
+     "trend": "down",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a89"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a8a"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a8b"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "67753f4d1f46372fdcb7df20",
+     "trend": "up",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a8c"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a8d"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a8e"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aaa0e24f2d54a52373",
+     "trend": "up",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a8f"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a90"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a91"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aca0e24f2d54a53694",
+     "trend": "up",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a92"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a93"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a94"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "633eca231a782883d7a1af70",
+     "trend": "up",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a95"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a96"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a97"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52d92",
+     "trend": "up",
+     "at": 2,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a98"
+      },
+      {
+       "at": 1,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a99"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a9a"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 2
+    },
+    {
+     "card": "60c2b3aca0e24f2d54a53691",
+     "trend": "down",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a9b"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a9c"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a9d"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "63bc090db136fef7dee7f9af",
+     "trend": "down",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156a9e"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156a9f"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa0"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52fd5",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156aa1"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa2"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa3"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52fdc",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156aa4"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa5"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa6"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "6968e3c658fa67626497da31",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156aa7"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa8"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aa9"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "6992b2f4d03ac02d4400a045",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156aaa"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aab"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aac"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "62ddd693d4d4b99dbbc9568d",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156aad"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aae"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aaf"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aaa0e24f2d54a5191e",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156ab0"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab1"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab2"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "675444bb7701e82da64e1f6d",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156ab3"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab4"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab5"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a52a75",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156ab6"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab7"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156ab8"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    },
+    {
+     "card": "60c2b3aba0e24f2d54a525c4",
+     "trend": "up",
+     "at": 1,
+     "per": 11,
+     "otherPers": [
+      {
+       "at": 0,
+       "per": 89,
+       "_id": "6ac1749d468f05990c156ab9"
+      },
+      {
+       "at": 2,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156aba"
+      },
+      {
+       "at": 3,
+       "per": 0,
+       "_id": "6ac1749d468f05990c156abb"
+      }
+     ],
+     "aboveThresh": false,
+     "totalPer": 11.111111111111114,
+     "avgAt": 1
+    }
+   ]
+  }
+ }
+]

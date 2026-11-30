@@ -1,0 +1,10 @@
+# data & model caches (hak cipta Konami / ukuran besar; jangan di-commit)
+data/
+*.npy
+*.sqlite
+*.db
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
